@@ -1,0 +1,40 @@
+#Dependencies
+node_modules/
+**node_modules
+
+#environment variables and secrets
+.env
+.env.*
+!.env.example
+
+#Build Directories
+dist/
+build/
+.next/
+out/
+
+# Testing
+coverage/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# Runtime files
+*.pid
+*.seed
+
+# Local database backups
+*.sql
+*.dump
+*.backup
