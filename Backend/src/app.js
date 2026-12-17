@@ -5,6 +5,8 @@ import cookieParser from "cookie-parser";
 import helmet from "helmet";
 
 import authRoutes from './routes/authRoutes.js'
+import userRoutes from './routes/userRoutes.js'
+import customerRoutes from './routes/customerRoutes.js';
 
 const app = express();
 
@@ -15,6 +17,8 @@ app.use(cookieParser())
 app.use(helmet())
 
 app.use('/api/auth', authRoutes)
+app.use('/api/users', userRoutes)
+app.use('/api/customers', customerRoutes)
 
 
 app.use((req, res) => {
